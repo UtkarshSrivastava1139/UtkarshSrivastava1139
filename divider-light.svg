@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="16" viewBox="0 0 1200 16" aria-hidden="true">
+  <defs>
+    <linearGradient id="sparkL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e5480f" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#e5480f" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#e5480f" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      @keyframes run {
+        0% { transform: translateX(-220px); }
+        100% { transform: translateX(1240px); }
+      }
+      .p { animation: run 5.2s linear infinite; }
+    </style>
+    <clipPath id="cL"><rect x="0" y="0" width="1200" height="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#cL)">
+    <line x1="0" y1="8" x2="1200" y2="8" stroke="#dfd8ca" stroke-width="1"/>
+    <rect class="p" x="0" y="7.2" width="180" height="1.6" fill="url(#sparkL)"/>
+  </g>
+</svg>

@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Utkarsh Srivastava · AI &amp; Full-Stack Builder">
+  <defs>
+    <radialGradient id="warmGlowL" cx="38%" cy="62%" r="48%">
+      <stop offset="0%" stop-color="#ff5a1f" stop-opacity="0.16"/>
+      <stop offset="48%" stop-color="#ff8c59" stop-opacity="0.06"/>
+      <stop offset="82%" stop-color="#f6f3ec" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="scanLineL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e5480f" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#e5480f" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#e5480f" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="gridL" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#181715" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <clipPath id="cardClipL">
+      <rect x="1" y="1" width="1198" height="378" rx="18"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .disp { font-family: 'Arial Black', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-weight: 900; }
+      .sans { font-family: 'Segoe UI', 'Helvetica Neue', -apple-system, BlinkMacSystemFont, Arial, sans-serif; }
+      .serif { font-family: Georgia, 'Times New Roman', serif; }
+
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.45; }
+      }
+      @keyframes pulseRing {
+        0% { opacity: 0.65; r: 4; }
+        100% { opacity: 0; r: 12; }
+      }
+      @keyframes sweep {
+        0% { transform: translateX(-380px); }
+        100% { transform: translateX(1260px); }
+      }
+      @keyframes bob {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-3px); }
+      }
+      .dot { animation: pulse 2.2s ease-in-out infinite; }
+      .ring { animation: pulseRing 2.2s ease-out infinite; }
+      .beam { animation: sweep 5.8s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite; }
+      .nod { animation: bob 3.6s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClipL)">
+    <rect width="1200" height="380" fill="#f6f3ec"/>
+    <rect width="1200" height="380" fill="url(#gridL)"/>
+    <rect width="1200" height="380" fill="url(#warmGlowL)"/>
+
+    <path d="M 32 56 L 32 28 L 60 28" fill="none" stroke="#e5480f" stroke-opacity="0.45" stroke-width="1.2"/>
+    <path d="M 1168 326 L 1168 354 L 1140 354" fill="none" stroke="#e5480f" stroke-opacity="0.45" stroke-width="1.2"/>
+
+    <rect x="0" y="0" width="1200" height="1.5" fill="#e2ddd3"/>
+    <rect class="beam" x="0" y="0" width="320" height="1.8" fill="url(#scanLineL)"/>
+    <rect x="0" y="378.5" width="1200" height="1.5" fill="#e2ddd3"/>
+
+    <rect x="56" y="46" width="444" height="28" rx="14" fill="#ebe6dc" stroke="#d6cfc2" stroke-width="1"/>
+    <circle class="ring" cx="74" cy="60" r="4" fill="none" stroke="#e5480f" stroke-width="1.2"/>
+    <circle class="dot" cx="74" cy="60" r="4" fill="#e5480f"/>
+    <text x="88" y="64" class="mono" font-size="11" letter-spacing="1.4" fill="#4f4c46">NOIDA, INDIA · PRE-FINAL YEAR · OPEN TO ROLES</text>
+
+    <text x="52" y="168" class="disp" font-size="108" letter-spacing="-4.5" fill="#111114">UTKARSH</text>
+    <text x="56" y="220" class="disp" font-size="44" letter-spacing="3.5" fill="none" stroke="#e5480f" stroke-width="1.8">SRIVASTAVA</text>
+
+    <text x="56" y="268" class="serif" font-style="italic" font-size="24" fill="#1c1b19">I build AI systems, and the platforms</text>
+    <text x="56" y="297" class="serif" font-style="italic" font-size="24" fill="#1c1b19">people actually use them on.</text>
+
+    <line x1="56" y1="322" x2="640" y2="322" stroke="#d6cfc2" stroke-width="1"/>
+    <text x="56" y="344" class="mono" font-size="11" letter-spacing="1.2" fill="#5e5a53">B.TECH CSE (DS) · JSS NOIDA</text>
+    <text x="275" y="344" class="mono" font-size="11" fill="#e5480f">/</text>
+    <text x="292" y="344" class="mono" font-size="11" letter-spacing="1.2" fill="#5e5a53">CGPA 8.87</text>
+    <text x="380" y="344" class="mono" font-size="11" fill="#e5480f">/</text>
+    <text x="397" y="344" class="mono" font-size="11" letter-spacing="1.2" fill="#5e5a53">10× HACKATHON FINALIST</text>
+
+    <!-- Archival paper Gallery Placard -->
+    <rect x="708" y="66" width="440" height="252" rx="16" fill="#fcfaf5" stroke="#d6cfc2" stroke-width="1.2"/>
+    <rect x="708" y="66" width="440" height="44" rx="16" fill="#f1ece2"/>
+    <rect x="708" y="94" width="440" height="16" fill="#f1ece2"/>
+    <line x1="708" y1="110" x2="1148" y2="110" stroke="#dfd8ca" stroke-width="1"/>
+
+    <rect x="726" y="77" width="76" height="22" rx="11" fill="#e5480f"/>
+    <text x="764" y="92" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#fcfaf5">BUILDER</text>
+    <text x="844" y="92" text-anchor="middle" class="mono" font-size="10.5" fill="#6d6961">RESEARCH</text>
+    <text x="926" y="92" text-anchor="middle" class="mono" font-size="10.5" fill="#6d6961">COMMUNITY</text>
+
+    <g class="nod">
+      <line x1="1123" y1="89" x2="1123" y2="79" stroke="#6d6961" stroke-width="1.4" stroke-linecap="round"/>
+      <circle cx="1123" cy="77" r="2.6" fill="#e5480f"/>
+      <circle cx="1123" cy="111" r="14" fill="#1d1d22" stroke="#4a433d" stroke-width="1.2"/>
+      <circle cx="1123" cy="111" r="10" fill="#09090b"/>
+      <path d="M 1117 111 A 6 6 0 1 1 1129 111" fill="none" stroke="#ff7a3c" stroke-width="2.1" stroke-linecap="round"/>
+      <circle cx="1126" cy="108" r="1.4" fill="#fff4e6"/>
+    </g>
+
+    <rect x="728" y="131" width="66" height="20" rx="10" fill="#efebe1" stroke="#d8d1c4" stroke-width="1"/>
+    <text x="761" y="145" text-anchor="middle" class="mono" font-size="9.5" fill="#4f4c46">SHIPPED</text>
+    <text x="808" y="145" class="sans" font-size="13.5" font-weight="600" fill="#141416">Projects built &amp; shipped</text>
+    <text x="1128" y="145" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#e5480f">15+</text>
+    <line x1="728" y1="164" x2="1128" y2="164" stroke="#e8e2d7" stroke-width="1"/>
+
+    <rect x="728" y="177" width="66" height="20" rx="10" fill="#efebe1" stroke="#d8d1c4" stroke-width="1"/>
+    <text x="761" y="191" text-anchor="middle" class="mono" font-size="9.5" fill="#4f4c46">GLOBAL</text>
+    <text x="808" y="191" class="sans" font-size="13.5" font-weight="600" fill="#141416">IEEE YESIST&apos;12 · Malaysia</text>
+    <text x="1128" y="191" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#141416">Top 30</text>
+    <line x1="728" y1="210" x2="1128" y2="210" stroke="#e8e2d7" stroke-width="1"/>
+
+    <rect x="728" y="223" width="66" height="20" rx="10" fill="#efebe1" stroke="#d8d1c4" stroke-width="1"/>
+    <text x="761" y="237" text-anchor="middle" class="mono" font-size="9.5" fill="#4f4c46">NATIONAL</text>
+    <text x="808" y="237" class="sans" font-size="13.5" font-weight="600" fill="#141416">Hack4Delhi · Bharat Mandapam</text>
+    <text x="1128" y="237" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#141416">Top 30</text>
+    <line x1="728" y1="256" x2="1128" y2="256" stroke="#e8e2d7" stroke-width="1"/>
+
+    <rect x="728" y="269" width="66" height="20" rx="10" fill="#efebe1" stroke="#d8d1c4" stroke-width="1"/>
+    <text x="761" y="283" text-anchor="middle" class="mono" font-size="9.5" fill="#4f4c46">IEEE</text>
+    <text x="808" y="283" class="sans" font-size="13.5" font-weight="600" fill="#141416">ICSETI &amp; NCEA-SSEM 2026</text>
+    <text x="1128" y="283" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#e5480f">2 papers</text>
+
+    <text x="1124" y="344" text-anchor="end" class="mono" font-size="10.5" letter-spacing="1.2" fill="#6d6961">UTKARSHSRIVASTAVA.TECH ↗</text>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="378.5" rx="18" fill="none" stroke="#d6cfc2" stroke-width="1.2"/>
+</svg>

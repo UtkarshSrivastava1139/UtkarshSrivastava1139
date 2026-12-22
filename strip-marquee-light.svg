@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="48" viewBox="0 0 1200 48" role="img" aria-label="Applied AI, Agentic Systems, Full-Stack Platforms, RAG Pipelines, Event Infrastructure, Research, 10x Finalist">
+  <defs>
+    <style>
+      .label {
+        font-family: 'Arial Black', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+        font-weight: 900;
+        font-size: 13.5px;
+        letter-spacing: 1.8px;
+        fill: #181715;
+      }
+      @keyframes scroll {
+        0% { transform: translateX(0px); }
+        100% { transform: translateX(-1796px); }
+      }
+      .track {
+        animation: scroll 28s linear infinite;
+      }
+    </style>
+    <clipPath id="stripClipL">
+      <rect x="0" y="0" width="1200" height="48" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#stripClipL)">
+    <rect width="1200" height="48" fill="#f1ece2"/>
+    <g class="track">
+      <g transform="translate(0, 29)">
+        <circle cx="28" cy="-4" r="3.5" fill="#e5480f"/>
+        <text x="50" y="0" class="label">APPLIED AI</text>
+        <circle cx="184" cy="-4" r="3.5" fill="#e5480f"/>
+        <text x="206" y="0" class="label">AGENTIC SYSTEMS</text>
+        <circle cx="408" cy="-4" r="3.5" fill="#e5480f"/>
+        <text x="430" y="0" class="label">FULL-STACK PLATFORMS</text>
+        <circle cx="685" cy="-4" r="3.5" fill="#e5480f"/>
+        <text x="707" y="0" class="label">RAG PIPELINES</text>
+        <circle cx="876" cy="-4" r="3.5" fill="#e5480f"/>
+        <text x="898" y="0" class="label">EVENT INFRASTRUCTURE</text>
+        <circle cx="1159" cy="-4" r="3.5" fill="#e5480f"/>
+        <text x="1181" y="0" class="label">FASTAPI &amp; NODE.JS</text>
+        <circle cx="1391" cy="-4" r="3.5" fill="#e5480f"/>
+        <text x="1413" y="0" class="label">EDGE-AI RESEARCH</text>
+        <circle cx="1620" cy="-4" r="3.5" fill="#e5480f"/>
+        <text x="1642" y="0" class="label">10× FINALIST</text>
+      </g>
+      <g transform="translate(1796, 29)">
+        <circle cx="28" cy="-4" r="3.5" fill="#e5480f"/>
+        <text x="50" y="0" class="label">APPLIED AI</text>
+        <circle cx="184" cy="-4" r="3.5" fill="#e5480f"/>
+        <text x="206" y="0" class="label">AGENTIC SYSTEMS</text>
+        <circle cx="408" cy="-4" r="3.5" fill="#e5480f"/>
+        <text x="430" y="0" class="label">FULL-STACK PLATFORMS</text>
+        <circle cx="685" cy="-4" r="3.5" fill="#e5480f"/>
+        <text x="707" y="0" class="label">RAG PIPELINES</text>
+        <circle cx="876" cy="-4" r="3.5" fill="#e5480f"/>
+        <text x="898" y="0" class="label">EVENT INFRASTRUCTURE</text>
+        <circle cx="1159" cy="-4" r="3.5" fill="#e5480f"/>
+        <text x="1181" y="0" class="label">FASTAPI &amp; NODE.JS</text>
+        <circle cx="1391" cy="-4" r="3.5" fill="#e5480f"/>
+        <text x="1413" y="0" class="label">EDGE-AI RESEARCH</text>
+        <circle cx="1620" cy="-4" r="3.5" fill="#e5480f"/>
+        <text x="1642" y="0" class="label">10× FINALIST</text>
+      </g>
+    </g>
+  </g>
+  <rect x="0.6" y="0.6" width="1198.8" height="46.8" rx="10" fill="none" stroke="#d6cfc2" stroke-width="1.2"/>
+</svg>

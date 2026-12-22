@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Utkarsh Srivastava · AI &amp; Full-Stack Builder">
+  <defs>
+    <radialGradient id="amberGlow" cx="38%" cy="62%" r="48%">
+      <stop offset="0%" stop-color="#ff5a1f" stop-opacity="0.34"/>
+      <stop offset="42%" stop-color="#b83e12" stop-opacity="0.14"/>
+      <stop offset="78%" stop-color="#0b0b0c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nodEyeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff9b54" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#ff5a1f" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ff5a1f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="frameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2a2a31"/>
+      <stop offset="50%" stop-color="#1d1d22"/>
+      <stop offset="100%" stop-color="#2f241f"/>
+    </linearGradient>
+    <linearGradient id="scanLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff5a1f" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ff5a1f" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ff5a1f" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#17171b"/>
+      <stop offset="100%" stop-color="#101013"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#ffffff" stroke-opacity="0.032" stroke-width="1"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="1198" height="378" rx="18"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .disp { font-family: 'Arial Black', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-weight: 900; }
+      .sans { font-family: 'Segoe UI', 'Helvetica Neue', -apple-system, BlinkMacSystemFont, Arial, sans-serif; }
+      .serif { font-family: Georgia, 'Times New Roman', serif; }
+
+      @keyframes pulse {
+        0%, 100% { opacity: 1; r: 4; }
+        50% { opacity: 0.45; r: 3.4; }
+      }
+      @keyframes pulseRing {
+        0% { opacity: 0.7; r: 4; }
+        100% { opacity: 0; r: 12; }
+      }
+      @keyframes sweep {
+        0% { transform: translateX(-380px); }
+        100% { transform: translateX(1260px); }
+      }
+      @keyframes bob {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-3px); }
+      }
+      @keyframes blink {
+        0%, 92%, 100% { transform: scaleY(1); }
+        95% { transform: scaleY(0.14); }
+      }
+      .dot { animation: pulse 2.2s ease-in-out infinite; }
+      .ring { animation: pulseRing 2.2s ease-out infinite; }
+      .beam { animation: sweep 5.8s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite; }
+      .nod { animation: bob 3.6s ease-in-out infinite; }
+      .eye { transform-origin: 1123px 111px; animation: blink 4.8s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Obsidian base + architectural micro-grid + tungsten glow -->
+    <rect width="1200" height="380" fill="#0b0b0c"/>
+    <rect width="1200" height="380" fill="url(#grid)"/>
+    <rect width="1200" height="380" fill="url(#amberGlow)"/>
+
+    <!-- Faint right-side corner architectural ticks -->
+    <path d="M 32 56 L 32 28 L 60 28" fill="none" stroke="#ff5a1f" stroke-opacity="0.35" stroke-width="1.2"/>
+    <path d="M 1168 326 L 1168 354 L 1140 354" fill="none" stroke="#ff5a1f" stroke-opacity="0.35" stroke-width="1.2"/>
+
+    <!-- Top & bottom animated tungsten scan beams -->
+    <rect x="0" y="0" width="1200" height="1.5" fill="#1f1f25"/>
+    <rect class="beam" x="0" y="0" width="320" height="1.8" fill="url(#scanLine)"/>
+    <rect x="0" y="378.5" width="1200" height="1.5" fill="#1f1f25"/>
+    <rect class="beam" x="0" y="378.2" width="260" height="1.8" fill="url(#scanLine)" opacity="0.6"/>
+
+    <!-- Eyebrow status pill -->
+    <rect x="56" y="46" width="444" height="28" rx="14" fill="#131316" stroke="#26262d" stroke-width="1"/>
+    <circle class="ring" cx="74" cy="60" r="4" fill="none" stroke="#ff5a1f" stroke-width="1.2"/>
+    <circle class="dot" cx="74" cy="60" r="4" fill="#ff5a1f"/>
+    <text x="88" y="64" class="mono" font-size="11" letter-spacing="1.4" fill="#b8b4ac">NOIDA, INDIA · PRE-FINAL YEAR · OPEN TO ROLES</text>
+
+    <!-- Monumental wordmark -->
+    <text x="52" y="168" class="disp" font-size="108" letter-spacing="-4.5" fill="#f4f1ea">UTKARSH</text>
+    <text x="56" y="220" class="disp" font-size="44" letter-spacing="3.5" fill="none" stroke="#ff5a1f" stroke-width="1.6" stroke-opacity="0.92">SRIVASTAVA</text>
+
+    <!-- Serif editorial tagline + role line -->
+    <text x="56" y="268" class="serif" font-style="italic" font-size="24" fill="#f4f1ea" opacity="0.94">I build AI systems, and the platforms</text>
+    <text x="56" y="297" class="serif" font-style="italic" font-size="24" fill="#f4f1ea" opacity="0.94">people actually use them on.</text>
+
+    <!-- Subtle metadata baseline -->
+    <line x1="56" y1="322" x2="640" y2="322" stroke="#26262d" stroke-width="1"/>
+    <text x="56" y="344" class="mono" font-size="11" letter-spacing="1.2" fill="#8a8780">B.TECH CSE (DS) · JSS NOIDA</text>
+    <text x="275" y="344" class="mono" font-size="11" fill="#ff5a1f">/</text>
+    <text x="292" y="344" class="mono" font-size="11" letter-spacing="1.2" fill="#8a8780">CGPA 8.87</text>
+    <text x="380" y="344" class="mono" font-size="11" fill="#ff5a1f">/</text>
+    <text x="397" y="344" class="mono" font-size="11" letter-spacing="1.2" fill="#8a8780">10× HACKATHON FINALIST</text>
+
+    <!-- Right-hand Gallery Placard (mirrors hero mode card) -->
+    <rect x="708" y="66" width="440" height="252" rx="16" fill="url(#cardBg)" stroke="#2a2a31" stroke-width="1.2"/>
+    <rect x="708" y="66" width="440" height="44" rx="16" fill="#18181d"/>
+    <rect x="708" y="94" width="440" height="16" fill="#18181d"/>
+    <line x1="708" y1="110" x2="1148" y2="110" stroke="#26262d" stroke-width="1"/>
+
+    <!-- Active mode pills inside placard header -->
+    <rect x="726" y="77" width="76" height="22" rx="11" fill="#ff5a1f"/>
+    <text x="764" y="92" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#0b0b0c">BUILDER</text>
+    <text x="844" y="92" text-anchor="middle" class="mono" font-size="10.5" fill="#8a8780">RESEARCH</text>
+    <text x="926" y="92" text-anchor="middle" class="mono" font-size="10.5" fill="#8a8780">COMMUNITY</text>
+
+    <!-- Mini Nod Mascot inside placard top-right -->
+    <g class="nod">
+      <!-- Antenna -->
+      <line x1="1123" y1="89" x2="1123" y2="79" stroke="#8a8780" stroke-width="1.4" stroke-linecap="round"/>
+      <circle cx="1123" cy="77" r="2.6" fill="#ff5a1f"/>
+      <!-- Dome -->
+      <circle cx="1123" cy="111" r="14" fill="#1d1d22" stroke="#4a433d" stroke-width="1.2"/>
+      <circle cx="1123" cy="111" r="10" fill="#09090b"/>
+      <circle cx="1123" cy="111" r="11" fill="url(#nodEyeGlow)" opacity="0.45"/>
+      <!-- Eye crescent -->
+      <g class="eye">
+        <path d="M 1117 111 A 6 6 0 1 1 1129 111" fill="none" stroke="#ff7a3c" stroke-width="2.1" stroke-linecap="round"/>
+        <circle cx="1126" cy="108" r="1.4" fill="#fff4e6"/>
+      </g>
+    </g>
+
+    <!-- Placard evidence rows -->
+    <!-- Row 1 -->
+    <rect x="728" y="131" width="66" height="20" rx="10" fill="#1e1e23" stroke="#303038" stroke-width="1"/>
+    <text x="761" y="145" text-anchor="middle" class="mono" font-size="9.5" fill="#b8b4ac">SHIPPED</text>
+    <text x="808" y="145" class="sans" font-size="13.5" font-weight="600" fill="#f4f1ea">Projects built &amp; shipped</text>
+    <text x="1128" y="145" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#ff5a1f">15+</text>
+    <line x1="728" y1="164" x2="1128" y2="164" stroke="#222227" stroke-width="1"/>
+
+    <!-- Row 2 -->
+    <rect x="728" y="177" width="66" height="20" rx="10" fill="#1e1e23" stroke="#303038" stroke-width="1"/>
+    <text x="761" y="191" text-anchor="middle" class="mono" font-size="9.5" fill="#b8b4ac">GLOBAL</text>
+    <text x="808" y="191" class="sans" font-size="13.5" font-weight="600" fill="#f4f1ea">IEEE YESIST&apos;12 · Malaysia</text>
+    <text x="1128" y="191" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#f4f1ea">Top 30</text>
+    <line x1="728" y1="210" x2="1128" y2="210" stroke="#222227" stroke-width="1"/>
+
+    <!-- Row 3 -->
+    <rect x="728" y="223" width="66" height="20" rx="10" fill="#1e1e23" stroke="#303038" stroke-width="1"/>
+    <text x="761" y="237" text-anchor="middle" class="mono" font-size="9.5" fill="#b8b4ac">NATIONAL</text>
+    <text x="808" y="237" class="sans" font-size="13.5" font-weight="600" fill="#f4f1ea">Hack4Delhi · Bharat Mandapam</text>
+    <text x="1128" y="237" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#f4f1ea">Top 30</text>
+    <line x1="728" y1="256" x2="1128" y2="256" stroke="#222227" stroke-width="1"/>
+
+    <!-- Row 4 -->
+    <rect x="728" y="269" width="66" height="20" rx="10" fill="#1e1e23" stroke="#303038" stroke-width="1"/>
+    <text x="761" y="283" text-anchor="middle" class="mono" font-size="9.5" fill="#b8b4ac">IEEE</text>
+    <text x="808" y="283" class="sans" font-size="13.5" font-weight="600" fill="#f4f1ea">ICSETI &amp; NCEA-SSEM 2026</text>
+    <text x="1128" y="283" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#ff5a1f">2 papers</text>
+
+    <!-- Bottom right subtle portfolio hint -->
+    <text x="1124" y="344" text-anchor="end" class="mono" font-size="10.5" letter-spacing="1.2" fill="#6f6c66">UTKARSHSRIVASTAVA.TECH ↗</text>
+  </g>
+
+  <!-- Outer hairline border -->
+  <rect x="0.75" y="0.75" width="1198.5" height="378.5" rx="18" fill="none" stroke="url(#frameGrad)" stroke-width="1.2"/>
+</svg>
