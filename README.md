@@ -268,13 +268,13 @@ Published IEEE Primary Author · 10x Hackathon Finalist · EDC Vice President (1
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=UtkarshSrivastava1139&show_icons=true&include_all_commits=true&bg_color=131316&title_color=ff5a1f&icon_color=ff5a1f&text_color=f4f1ea&border_color=232328&border_radius=12&hide_border=false" alt="GitHub Stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=UtkarshSrivastava1139&show_icons=true&hide_rank=true&disable_animations=true&bg_color=131316&title_color=ff5a1f&icon_color=ff5a1f&text_color=f4f1ea&border_color=232328&border_radius=12&hide_border=false" alt="GitHub Stats"/>
 &nbsp;
-<img height="165" src="https://streak-stats.demolab.com?user=UtkarshSrivastava1139&background=131316&border=232328&stroke=232328&ring=ff5a1f&fire=ff5a1f&currStreakNum=f4f1ea&sideNums=f4f1ea&currStreakLabel=ff5a1f&sideLabels=b8b4ac&dates=8a8780&border_radius=12" alt="GitHub Streak"/>
+<img height="165" src="https://streak-stats.demolab.com?user=UtkarshSrivastava1139&disable_animations=true&background=131316&border=232328&stroke=232328&ring=ff5a1f&fire=ff5a1f&currStreakNum=f4f1ea&sideNums=f4f1ea&currStreakLabel=ff5a1f&sideLabels=b8b4ac&dates=8a8780&border_radius=12" alt="GitHub Streak"/>
 
-<br/>
+<br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=UtkarshSrivastava1139&bg_color=131316&color=b8b4ac&line=ff5a1f&point=f4f1ea&area=true&area_color=ff5a1f&border_color=232328&radius=12&hide_border=false&custom_title=CONTRIBUTION%20SIGNAL" alt="Contribution Activity Graph"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=UtkarshSrivastava1139&theme=gruvbox" alt="GitHub Contribution Signal"/>
 
 </div>
 
